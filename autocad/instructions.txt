@@ -1,0 +1,11 @@
+Instructions from a colleague who works in AutoCAD
+==================================================
+
+1. LAYER: make a new layer CUT and set it current.
+2. LINE: from 0,0 to 120,0 to 0,60, then Close.
+3. OFFSET, distance 15: offset each of the three lines to the inside.
+4. TRIM: cut off the ends that stick out at the three inner corners,
+   so that a closed inner triangle is left.
+5. Measure two things:
+   - the distance between the two ends of the lower inner line
+   - the total length of all six lines

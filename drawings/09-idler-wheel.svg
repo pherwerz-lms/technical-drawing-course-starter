@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:freecad="https://www.freecad.org/wiki/index.php?title=Svg_Namespace" width="297mm" height="210mm" viewBox="0 0 297 210">
+<rect width="297" height="210" style="fill:#ffffff"/>
+<g id="frame" style="fill:none">
+<rect x="10" y="10" width="277" height="190" style="stroke:#000000;stroke-width:0.7;fill:none"/>
+</g>
+<text x="281" y="205" style="font-size:3.5px;font-family:osifont,sans-serif;fill:#000000">A4</text>
+<g id="titleblock">
+<rect x="117" y="164" width="170" height="36" style="stroke:#000000;stroke-width:0.7;fill:none"/>
+<line x1="117" y1="176" x2="287" y2="176" style="stroke:#000000;stroke-width:0.35"/>
+<line x1="117" y1="188" x2="287" y2="188" style="stroke:#000000;stroke-width:0.35"/>
+<line x1="202" y1="164" x2="202" y2="188" style="stroke:#000000;stroke-width:0.35"/>
+<line x1="247" y1="164" x2="247" y2="176" style="stroke:#000000;stroke-width:0.35"/>
+<line x1="227" y1="176" x2="227" y2="188" style="stroke:#000000;stroke-width:0.35"/>
+<line x1="257" y1="176" x2="257" y2="188" style="stroke:#000000;stroke-width:0.35"/>
+<line x1="162" y1="188" x2="162" y2="200" style="stroke:#000000;stroke-width:0.35"/>
+<line x1="192" y1="188" x2="192" y2="200" style="stroke:#000000;stroke-width:0.35"/>
+<line x1="212" y1="188" x2="212" y2="200" style="stroke:#000000;stroke-width:0.35"/>
+<line x1="247" y1="188" x2="247" y2="200" style="stroke:#000000;stroke-width:0.35"/>
+<text x="118.5" y="167.2" style="font-size:2.2px;font-family:osifont,sans-serif;fill:#000000">Title</text>
+<text x="118.5" y="173.5" freecad:editable="title" style="font-size:5px;font-family:osifont,sans-serif;fill:#000000"><tspan>Idler wheel assembly</tspan></text>
+<text x="203.5" y="167.2" style="font-size:2.2px;font-family:osifont,sans-serif;fill:#000000">Drawing number</text>
+<text x="203.5" y="173.5" freecad:editable="drawing_number" style="font-size:5px;font-family:osifont,sans-serif;fill:#000000"><tspan>TD-109</tspan></text>
+<text x="248.5" y="167.2" style="font-size:2.2px;font-family:osifont,sans-serif;fill:#000000">Revision</text>
+<text x="248.5" y="173.5" freecad:editable="revision" style="font-size:5px;font-family:osifont,sans-serif;fill:#000000"><tspan>A</tspan></text>
+<text x="118.5" y="179.2" style="font-size:2.2px;font-family:osifont,sans-serif;fill:#000000">Material</text>
+<text x="118.5" y="185.5" freecad:editable="material" style="font-size:3.5px;font-family:osifont,sans-serif;fill:#000000"><tspan>See parts list</tspan></text>
+<text x="203.5" y="179.2" style="font-size:2.2px;font-family:osifont,sans-serif;fill:#000000">Scale</text>
+<text x="203.5" y="185.5" freecad:editable="scale" style="font-size:3.5px;font-family:osifont,sans-serif;fill:#000000"><tspan>1:1</tspan></text>
+<text x="228.5" y="179.2" style="font-size:2.2px;font-family:osifont,sans-serif;fill:#000000">Units</text>
+<text x="228.5" y="185.5" freecad:editable="units" style="font-size:3.5px;font-family:osifont,sans-serif;fill:#000000"><tspan>mm</tspan></text>
+<text x="258.5" y="179.2" style="font-size:2.2px;font-family:osifont,sans-serif;fill:#000000">Sheet</text>
+<text x="258.5" y="185.5" freecad:editable="sheet" style="font-size:3.5px;font-family:osifont,sans-serif;fill:#000000"><tspan>1 of 1</tspan></text>
+<text x="118.5" y="191.2" style="font-size:2.2px;font-family:osifont,sans-serif;fill:#000000">General tolerance</text>
+<text x="118.5" y="197.5" freecad:editable="tolerance" style="font-size:3.5px;font-family:osifont,sans-serif;fill:#000000"><tspan>ISO 2768-m</tspan></text>
+<text x="163.5" y="191.2" style="font-size:2.2px;font-family:osifont,sans-serif;fill:#000000">Projection</text>
+<text x="163.5" y="197.5" freecad:editable="projection" style="font-size:3.5px;font-family:osifont,sans-serif;fill:#000000"><tspan>First angle</tspan></text>
+<text x="213.5" y="191.2" style="font-size:2.2px;font-family:osifont,sans-serif;fill:#000000">Drawn by</text>
+<text x="213.5" y="197.5" freecad:editable="drawn_by" style="font-size:3.5px;font-family:osifont,sans-serif;fill:#000000"><tspan>Course</tspan></text>
+<text x="248.5" y="191.2" style="font-size:2.2px;font-family:osifont,sans-serif;fill:#000000">Date</text>
+<text x="248.5" y="197.5" freecad:editable="date" style="font-size:3.5px;font-family:osifont,sans-serif;fill:#000000"><tspan>2026-12-01</tspan></text>
+<g id="first-angle-symbol">
+<path d="M 194,192.75 L 199,191.5 L 199,196.5 L 194,195.25 Z" style="stroke:#000000;stroke-width:0.35;fill:none"/>
+<circle cx="205.5" cy="194" r="2.5" style="stroke:#000000;stroke-width:0.35;fill:none"/><circle cx="205.5" cy="194" r="1.25" style="stroke:#000000;stroke-width:0.35;fill:none"/>
+<path d="M 193,194 H 200 M 202,194 H 209 M 205.5,190.5 V 197.5" style="stroke:#000000;stroke-width:0.18;fill:none;stroke-dasharray:2,0.5,0.4,0.5"/>
+</g></g>
+<path d="M 84,81.481 L 84.481,81 M 84,85.158 L 88.158,81 M 84,88.835 L 91.835,81 M 84,92.512 L 94,82.512 M 84,96.189 L 94,86.189 M 84,99.866 L 94,89.866 M 84,103.543 L 94,93.543 M 84,107.22 L 94,97.22 M 84,110.897 L 94,100.897 M 84,114.574 L 94,104.574 M 85.251,117 L 94,108.251 M 88.928,117 L 94,111.928 M 92.605,117 L 94,115.605" style="stroke:#000;stroke-width:0.18;fill:none"/>
+<path d="M 84,117 L 84,81" style="stroke:#000;stroke-width:0.5;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 94,117 L 94,81" style="stroke:#000;stroke-width:0.5;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 84,55.743 L 84.743,55 M 84,59.42 L 88.42,55 M 84,63.097 L 92.097,55 M 84,66.774 L 94,56.774 M 85.451,69 L 94,60.451 M 89.127,69 L 94,64.127 M 92.804,69 L 94,67.804" style="stroke:#000;stroke-width:0.18;fill:none"/>
+<path d="M 84,69 L 84,55" style="stroke:#000;stroke-width:0.5;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 94,69 L 94,55" style="stroke:#000;stroke-width:0.5;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 84,55 L 94,55" style="stroke:#000;stroke-width:0.5;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 126,83.605 L 128.605,81 M 126,87.282 L 132.282,81 M 126,90.959 L 135.959,81 M 126,94.636 L 136,84.636 M 126,98.313 L 136,88.313 M 126,101.99 L 136,91.99 M 126,105.667 L 136,95.667 M 126,109.344 L 136,99.344 M 126,113.02 L 136,103.02 M 126,116.697 L 136,106.697 M 129.374,117 L 136,110.374 M 133.051,117 L 136,114.051" style="stroke:#000;stroke-width:0.18;fill:none"/>
+<path d="M 126,117 L 126,81" style="stroke:#000;stroke-width:0.5;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 136,117 L 136,81" style="stroke:#000;stroke-width:0.5;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 126,57.866 L 128.866,55 M 126,61.543 L 132.543,55 M 126,65.22 L 136,55.22 M 126,68.897 L 136,58.897 M 129.574,69 L 136,62.574 M 133.251,69 L 136,66.251" style="stroke:#000;stroke-width:0.18;fill:none"/>
+<path d="M 126,69 L 126,55" style="stroke:#000;stroke-width:0.5;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 136,69 L 136,55" style="stroke:#000;stroke-width:0.5;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 126,55 L 136,55" style="stroke:#000;stroke-width:0.5;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 70,125 L 150,125 L 150,117" style="stroke:#000;stroke-width:0.5;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 70,125 L 70,117" style="stroke:#000;stroke-width:0.5;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 70,117 L 84,117" style="stroke:#000;stroke-width:0.5;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 94,117 L 126,117" style="stroke:#000;stroke-width:0.5;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 136,117 L 150,117" style="stroke:#000;stroke-width:0.5;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 70,117.543 L 70.543,117 M 70,121.22 L 74.22,117 M 70,124.897 L 77.897,117 M 73.574,125 L 81.574,117 M 77.251,125 L 85.251,117 M 80.928,125 L 88.928,117 M 84.605,125 L 92.605,117 M 88.282,125 L 96.282,117 M 91.959,125 L 99.959,117 M 95.636,125 L 103.636,117 M 99.313,125 L 107.313,117 M 102.99,125 L 110.99,117 M 106.667,125 L 114.667,117 M 110.344,125 L 118.344,117 M 114.02,125 L 122.02,117 M 117.697,125 L 125.697,117 M 121.374,125 L 129.374,117 M 125.051,125 L 133.051,117 M 128.728,125 L 136.728,117 M 132.405,125 L 140.405,117 M 136.082,125 L 144.082,117 M 139.759,125 L 147.759,117 M 143.436,125 L 150,118.436 M 147.113,125 L 150,122.113" style="stroke:#000;stroke-width:0.18;fill:none"/>
+<path d="M 98,66 L 122,66 L 122,47 L 98,47 Z" style="stroke:#000;stroke-width:0.5;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 121.652,47 L 122,47.348 M 118.541,47 L 122,50.459 M 115.43,47 L 122,53.57 M 112.318,47 L 122,56.682 M 109.207,47 L 122,59.793 M 106.096,47 L 122,62.904 M 102.984,47 L 121.984,66 M 99.873,47 L 118.873,66 M 98,48.238 L 115.762,66 M 98,51.349 L 112.651,66 M 98,54.461 L 109.539,66 M 98,57.572 L 106.428,66 M 98,60.683 L 103.317,66 M 98,63.794 L 100.206,66" style="stroke:#000;stroke-width:0.18;fill:none"/>
+<path d="M 98,84 L 122,84 L 122,103 L 98,103 Z" style="stroke:#000;stroke-width:0.5;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 121.317,84 L 122,84.683 M 118.206,84 L 122,87.794 M 115.094,84 L 122,90.906 M 111.983,84 L 122,94.017 M 108.872,84 L 122,97.128 M 105.761,84 L 122,100.239 M 102.649,84 L 121.649,103 M 99.538,84 L 118.538,103 M 98,85.573 L 115.427,103 M 98,88.685 L 112.315,103 M 98,91.796 L 109.204,103 M 98,94.907 L 106.093,103 M 98,98.018 L 102.982,103 M 98,101.13 L 99.87,103" style="stroke:#000;stroke-width:0.18;fill:none"/>
+<path d="M 96,69 L 124,69 L 124,66 L 96,66 Z" style="stroke:#000;stroke-width:0.5;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 96,66.37 L 96.37,66 M 96,68.35 L 98.35,66 M 97.33,69 L 100.33,66 M 99.31,69 L 102.31,66 M 101.29,69 L 104.29,66 M 103.27,69 L 106.27,66 M 105.249,69 L 108.249,66 M 107.229,69 L 110.229,66 M 109.209,69 L 112.209,66 M 111.189,69 L 114.189,66 M 113.169,69 L 116.169,66 M 115.149,69 L 118.149,66 M 117.129,69 L 120.129,66 M 119.109,69 L 122.109,66 M 121.089,69 L 124,66.089 M 123.069,69 L 124,68.069" style="stroke:#000;stroke-width:0.18;fill:none"/>
+<path d="M 96,81 L 124,81 L 124,84 L 96,84 Z" style="stroke:#000;stroke-width:0.5;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 96,82.209 L 97.209,81 M 96.189,84 L 99.189,81 M 98.169,84 L 101.169,81 M 100.149,84 L 103.149,81 M 102.129,84 L 105.129,81 M 104.109,84 L 107.109,81 M 106.089,84 L 109.089,81 M 108.069,84 L 111.069,81 M 110.048,84 L 113.048,81 M 112.028,84 L 115.028,81 M 114.008,84 L 117.008,81 M 115.988,84 L 118.988,81 M 117.968,84 L 120.968,81 M 119.948,84 L 122.948,81 M 121.928,84 L 124,81.928 M 123.908,84 L 124,83.908" style="stroke:#000;stroke-width:0.18;fill:none"/>
+<path d="M 81,82 L 81,68 L 83.99,68 L 84,82 Z" style="stroke:#000;stroke-width:0.5;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 84,81 L 141,81 L 142,80 L 142,70 L 141,69 L 84,69 Z" style="stroke:#000;stroke-width:0.5;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 81,85 L 84,85 L 84,65 L 81,65 Z" style="stroke:#000;stroke-width:0.5;fill:#fff;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 137,83 L 138.6,83 L 138.6,67 L 137,67 Z" style="stroke:#000;stroke-width:0.5;fill:#fff;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 137,70 L 138.6,70" style="stroke:#000;stroke-width:0.25;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 137,80 L 138.6,80" style="stroke:#000;stroke-width:0.25;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 76,75 L 148,75" style="stroke:#000;stroke-width:0.2;fill:none;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:6,1,1,1"/>
+<path d="M 71,117 L 81,117 L 81,111 L 71,111 Z" style="stroke:#000;stroke-width:0.5;fill:#fff;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 73,131 L 79,131 L 79,117 L 73,117 Z" style="stroke:#000;stroke-width:0.5;fill:#fff;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 76,134 L 76,107" style="stroke:#000;stroke-width:0.2;fill:none;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:6,1,1,1"/>
+<path d="M 73.6,131 L 73.6,119" style="stroke:#000;stroke-width:0.25;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 78.4,131 L 78.4,119" style="stroke:#000;stroke-width:0.25;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 139,117 L 149,117 L 149,111 L 139,111 Z" style="stroke:#000;stroke-width:0.5;fill:#fff;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 141,131 L 147,131 L 147,117 L 141,117 Z" style="stroke:#000;stroke-width:0.5;fill:#fff;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 144,134 L 144,107" style="stroke:#000;stroke-width:0.2;fill:none;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:6,1,1,1"/>
+<path d="M 141.6,131 L 141.6,119" style="stroke:#000;stroke-width:0.25;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 146.4,131 L 146.4,119" style="stroke:#000;stroke-width:0.25;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 106,121 L 94.634,133.99" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<circle cx="106" cy="121" r="0.6" style="fill:#000"/><circle cx="92" cy="137" r="4" style="stroke:#000;stroke-width:0.25;fill:#fff"/>
+<text x="92" y="138.3" text-anchor="middle" style="font-size:3.8px;font-family:osifont,sans-serif;fill:#000">1</text>
+<path d="M 110,55 L 108.285,30.99" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<circle cx="110" cy="55" r="0.6" style="fill:#000"/><circle cx="108" cy="27" r="4" style="stroke:#000;stroke-width:0.25;fill:#fff"/>
+<text x="108" y="28.3" text-anchor="middle" style="font-size:3.8px;font-family:osifont,sans-serif;fill:#000">2</text>
+<path d="M 130,73 L 153.38,46.023" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<circle cx="130" cy="73" r="0.6" style="fill:#000"/><circle cx="156" cy="43" r="4" style="stroke:#000;stroke-width:0.25;fill:#fff"/>
+<text x="156" y="44.3" text-anchor="middle" style="font-size:3.8px;font-family:osifont,sans-serif;fill:#000">3</text>
+<path d="M 104,67.5 L 72.828,36.328" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<circle cx="104" cy="67.5" r="0.6" style="fill:#000"/><circle cx="70" cy="33.5" r="4" style="stroke:#000;stroke-width:0.25;fill:#fff"/>
+<text x="70" y="34.8" text-anchor="middle" style="font-size:3.8px;font-family:osifont,sans-serif;fill:#000">4</text>
+<path d="M 137.8,81 L 159.902,86.101" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<circle cx="137.8" cy="81" r="0.6" style="fill:#000"/><circle cx="163.8" cy="87" r="4" style="stroke:#000;stroke-width:0.25;fill:#fff"/>
+<text x="163.8" y="88.3" text-anchor="middle" style="font-size:3.8px;font-family:osifont,sans-serif;fill:#000">5</text>
+<path d="M 76,114 L 57.641,105.655" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<circle cx="76" cy="114" r="0.6" style="fill:#000"/><circle cx="54" cy="104" r="4" style="stroke:#000;stroke-width:0.25;fill:#fff"/>
+<text x="54" y="105.3" text-anchor="middle" style="font-size:3.8px;font-family:osifont,sans-serif;fill:#000">6</text>
+<path d="M 70,125.8 L 70,152.2" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<path d="M 150,125.8 L 150,152.2" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<path d="M 70,151 L 150,151" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<path d="M 70,151 L 72.6,150.558 L 72.6,151.442 Z" style="fill:#000;stroke:none"/>
+<path d="M 150,151 L 147.4,151.442 L 147.4,150.558 Z" style="fill:#000;stroke:none"/>
+<text x="110" y="150" text-anchor="middle" style="font-size:3.5px;font-family:osifont,sans-serif;fill:#000">80</text>
+<path d="M 69.2,125 L 26.8,125" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<path d="M 97.2,47 L 26.8,47" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<path d="M 28,47 L 28,125" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<path d="M 28,47 L 28.442,49.6 L 27.558,49.6 Z" style="fill:#000;stroke:none"/>
+<path d="M 28,125 L 27.558,122.4 L 28.442,122.4 Z" style="fill:#000;stroke:none"/>
+<text x="27" y="86" text-anchor="middle" style="font-size:3.5px;font-family:osifont,sans-serif;fill:#000" transform="rotate(-90 27 86)">78</text>
+<path d="M 69.2,125 L 36.8,125" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<path d="M 75.2,75 L 36.8,75" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<path d="M 38,75 L 38,125" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<path d="M 38,75 L 38.442,77.6 L 37.558,77.6 Z" style="fill:#000;stroke:none"/>
+<path d="M 38,125 L 37.558,122.4 L 38.442,122.4 Z" style="fill:#000;stroke:none"/>
+<text x="37" y="100" text-anchor="middle" style="font-size:3.5px;font-family:osifont,sans-serif;fill:#000" transform="rotate(-90 37 100)">50</text>
+<rect x="176" y="60" width="12" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="177.5" y="65" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">6</text>
+<rect x="188" y="60" width="40" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="189.5" y="65" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">Screw M6 × 14</text>
+<rect x="228" y="60" width="12" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="229.5" y="65" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">4</text>
+<rect x="240" y="60" width="42" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="241.5" y="65" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">Steel 8.8</text>
+<rect x="176" y="67" width="12" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="177.5" y="72" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">5</text>
+<rect x="188" y="67" width="40" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="189.5" y="72" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">Retaining ring</text>
+<rect x="228" y="67" width="12" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="229.5" y="72" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">1</text>
+<rect x="240" y="67" width="42" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="241.5" y="72" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">Spring steel</text>
+<rect x="176" y="74" width="12" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="177.5" y="79" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">4</text>
+<rect x="188" y="74" width="40" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="189.5" y="79" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">Bush</text>
+<rect x="228" y="74" width="12" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="229.5" y="79" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">1</text>
+<rect x="240" y="74" width="42" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="241.5" y="79" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">Bronze</text>
+<rect x="176" y="81" width="12" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="177.5" y="86" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">3</text>
+<rect x="188" y="81" width="40" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="189.5" y="86" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">Shaft</text>
+<rect x="228" y="81" width="12" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="229.5" y="86" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">1</text>
+<rect x="240" y="81" width="42" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="241.5" y="86" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">Steel C45</text>
+<rect x="176" y="88" width="12" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="177.5" y="93" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">2</text>
+<rect x="188" y="88" width="40" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="189.5" y="93" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">Wheel</text>
+<rect x="228" y="88" width="12" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="229.5" y="93" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">1</text>
+<rect x="240" y="88" width="42" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="241.5" y="93" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">Nylon</text>
+<rect x="176" y="95" width="12" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="177.5" y="100" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">1</text>
+<rect x="188" y="95" width="40" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="189.5" y="100" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">Fork</text>
+<rect x="228" y="95" width="12" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="229.5" y="100" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">1</text>
+<rect x="240" y="95" width="42" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="241.5" y="100" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">Mild steel</text>
+<rect x="176" y="102" width="12" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="177.5" y="107" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">Item</text>
+<rect x="188" y="102" width="40" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="189.5" y="107" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">Name</text>
+<rect x="228" y="102" width="12" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="229.5" y="107" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">Qty</text>
+<rect x="240" y="102" width="42" height="7" rx="0" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<text x="241.5" y="107" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">Material</text>
+<text x="176" y="125" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">Section through the axis of the shaft.</text>
+<text x="176" y="130.5" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">Two screws lie behind the two that are seen.</text>
+<text x="176" y="136" text-anchor="start" style="font-size:3.6px;font-family:osifont,sans-serif;fill:#000">The shaft, screws and ring are not hatched.</text>
+</svg>

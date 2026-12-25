@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:freecad="https://www.freecad.org/wiki/index.php?title=Svg_Namespace" width="210mm" height="130mm" viewBox="0 0 210 130">
+<rect width="210" height="130" style="fill:#ffffff"/>
+<path d="M 17.4,100 L 17.4,34 L 35,34 L 35,86.8 L 167,86.8 L 167,34 L 184.6,34 L 184.6,100 Z" style="stroke:#000;stroke-width:0.5;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M 17.4,37.773 L 21.173,34 M 17.4,42.015 L 25.415,34 M 17.4,46.258 L 29.658,34 M 17.4,50.501 L 33.901,34 M 17.4,54.743 L 35,37.143 M 17.4,58.986 L 35,41.386 M 17.4,63.229 L 35,45.629 M 17.4,67.471 L 35,49.871 M 17.4,71.714 L 35,54.114 M 17.4,75.956 L 35,58.356 M 17.4,80.199 L 35,62.599 M 17.4,84.442 L 35,66.842 M 17.4,88.684 L 35,71.084 M 17.4,92.927 L 35,75.327 M 17.4,97.17 L 35,79.57 M 18.812,100 L 35,83.812 M 23.055,100 L 36.255,86.8 M 27.298,100 L 40.498,86.8 M 31.54,100 L 44.74,86.8 M 35.783,100 L 48.983,86.8 M 40.026,100 L 53.226,86.8 M 44.268,100 L 57.468,86.8 M 48.511,100 L 61.711,86.8 M 52.753,100 L 65.953,86.8 M 56.996,100 L 70.196,86.8 M 61.239,100 L 74.439,86.8 M 65.481,100 L 78.681,86.8 M 69.724,100 L 82.924,86.8 M 73.967,100 L 87.167,86.8 M 78.209,100 L 91.409,86.8 M 82.452,100 L 95.652,86.8 M 86.695,100 L 99.895,86.8 M 90.937,100 L 104.137,86.8 M 95.18,100 L 108.38,86.8 M 99.422,100 L 112.622,86.8 M 103.665,100 L 116.865,86.8 M 167,36.665 L 169.665,34 M 107.908,100 L 121.108,86.8 M 167,40.908 L 173.908,34 M 112.15,100 L 125.35,86.8 M 167,45.15 L 178.15,34 M 116.393,100 L 129.593,86.8 M 167,49.393 L 182.393,34 M 120.636,100 L 133.836,86.8 M 167,53.636 L 184.6,36.036 M 124.878,100 L 138.078,86.8 M 167,57.878 L 184.6,40.278 M 129.121,100 L 142.321,86.8 M 167,62.121 L 184.6,44.521 M 133.364,100 L 146.564,86.8 M 167,66.364 L 184.6,48.764 M 137.606,100 L 150.806,86.8 M 167,70.606 L 184.6,53.006 M 141.849,100 L 155.049,86.8 M 167,74.849 L 184.6,57.249 M 146.092,100 L 159.292,86.8 M 167,79.092 L 184.6,61.492 M 150.334,100 L 163.534,86.8 M 167,83.334 L 184.6,65.734 M 154.577,100 L 184.6,69.977 M 158.819,100 L 184.6,74.219 M 163.062,100 L 184.6,78.462 M 167.305,100 L 184.6,82.705 M 171.547,100 L 184.6,86.947 M 175.79,100 L 184.6,91.19 M 180.033,100 L 184.6,95.433 M 184.275,100 L 184.6,99.675" style="stroke:#000;stroke-width:0.18;fill:none"/>
+<path d="M 35,86.8 L 90,86.8 L 90,56 L 35,56 Z" style="stroke:#000;stroke-width:0.5;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<text x="62.5" y="74.7" text-anchor="middle" style="font-size:6px;font-family:osifont,sans-serif;fill:#000;font-weight:bold">1</text>
+<path d="M 90,86.8 L 129.6,86.8 L 129.6,56 L 90,56 Z" style="stroke:#000;stroke-width:0.5;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<text x="109.8" y="74.7" text-anchor="middle" style="font-size:6px;font-family:osifont,sans-serif;fill:#000;font-weight:bold">2</text>
+<path d="M 129.6,86.8 L 165.46,86.8 L 165.46,56 L 129.6,56 Z" style="stroke:#000;stroke-width:0.5;fill:none;stroke-linejoin:round;stroke-linecap:round"/>
+<text x="147.53" y="74.7" text-anchor="middle" style="font-size:6px;font-family:osifont,sans-serif;fill:#000;font-weight:bold">3</text>
+<path d="M 35,55.2 L 35,24.8" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<path d="M 90,55.2 L 90,24.8" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<path d="M 35,26 L 90,26" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<path d="M 35,26 L 37.6,25.558 L 37.6,26.442 Z" style="fill:#000;stroke:none"/>
+<path d="M 90,26 L 87.4,26.442 L 87.4,25.558 Z" style="fill:#000;stroke:none"/>
+<text x="62.5" y="25" text-anchor="middle" style="font-size:3.5px;font-family:osifont,sans-serif;fill:#000">25 ±0.1</text>
+<path d="M 90,55.2 L 90,24.8" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<path d="M 129.6,55.2 L 129.6,24.8" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<path d="M 90,26 L 129.6,26" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<path d="M 90,26 L 92.6,25.558 L 92.6,26.442 Z" style="fill:#000;stroke:none"/>
+<path d="M 129.6,26 L 127,26.442 L 127,25.558 Z" style="fill:#000;stroke:none"/>
+<text x="109.8" y="25" text-anchor="middle" style="font-size:3.5px;font-family:osifont,sans-serif;fill:#000">18 ±0.1</text>
+<path d="M 129.6,55.2 L 129.6,24.8" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<path d="M 165.46,55.2 L 165.46,24.8" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<path d="M 129.6,26 L 165.46,26" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<path d="M 129.6,26 L 132.2,25.558 L 132.2,26.442 Z" style="fill:#000;stroke:none"/>
+<path d="M 165.46,26 L 162.86,26.442 L 162.86,25.558 Z" style="fill:#000;stroke:none"/>
+<text x="147.53" y="25" text-anchor="middle" style="font-size:3.5px;font-family:osifont,sans-serif;fill:#000">16.7 ±0.2</text>
+<path d="M 35,100.8 L 35,115.2" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<path d="M 167,100.8 L 167,115.2" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<path d="M 35,114 L 167,114" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<path d="M 35,114 L 37.6,113.558 L 37.6,114.442 Z" style="fill:#000;stroke:none"/>
+<path d="M 167,114 L 164.4,114.442 L 164.4,113.558 Z" style="fill:#000;stroke:none"/>
+<g>
+<text x="96.8" y="113" text-anchor="start" style="font-size:3.5px;font-family:osifont,sans-serif;fill:#000">60</text>
+<text x="100.9" y="111.1" text-anchor="start" style="font-size:2.31px;font-family:osifont,sans-serif;fill:#000">+0.2</text>
+<text x="100.9" y="113.7" text-anchor="start" style="font-size:2.31px;font-family:osifont,sans-serif;fill:#000"> 0</text>
+</g>
+<path d="M 166.23,62.6 L 176.23,16.6" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<path d="M 176.23,16.6 L 184.23,16.6" style="stroke:#000;stroke-width:0.25;fill:none"/>
+<circle cx="166.23" cy="62.6" r="0.6" style="fill:#000"/>
+<text x="176.73" y="15.6" text-anchor="start" style="font-size:3.5px;font-family:osifont,sans-serif;fill:#000">gap</text>
+<text x="105" y="10" text-anchor="middle" style="font-size:4.2px;font-family:osifont,sans-serif;fill:#000">Three blocks pushed to the left in a channel. The gap is left on the right.</text>
+<text x="105" y="127" text-anchor="middle" style="font-size:3.5px;font-family:osifont,sans-serif;fill:#000">Sizes in millimetres. The gap is drawn larger than it is.</text>
+</svg>
